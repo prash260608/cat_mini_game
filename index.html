@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game">
+    <div style="position:relative;">
+        <img id="cat" src="cat.png">
+        <img id="accessory" src="" alt="">
+    </div>
+
+    <p id="status">Waiting for love…</p>
+
+    <div class="buttons">
+      <button onclick="feed()">Feed</button>
+      <button onclick="pet()">Pet</button>
+      <button onclick="sleepCat()">Sleep</button>
+
+    </div>
+  <div class="bar-container">
+    <p>Hunger</p>
+    <div class="bar"><div id="hunger-bar"></div></div>
+    <p>Energy</p>
+    <div class="bar"><div id="energy-bar"></div></div>
+    </div>
+    <p id="visits"></p>
+    <p id="diary"></p>
+
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>

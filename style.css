@@ -1,0 +1,79 @@
+body {
+  background:#fff5f7;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  font-family:Arial, sans-serif;
+}
+
+.game {
+  text-align:center;
+  background:white;
+  padding:20px;
+  border-radius:16px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+#cat {
+  width:200px;
+}
+
+button {
+  margin:5px;
+  padding:10px 16px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  background:#ffb3c6;
+}
+.bar-container { margin-top:20px; }
+
+.bar {
+  width:200px;
+  background:#eee;
+  height:16px;
+  border-radius:8px;
+  overflow:hidden;
+  margin:4px auto 12px;
+}
+
+#hunger-bar, #energy-bar {
+  height:100%;
+  width:50%;
+  transition:0.4s;
+  background:#ff9ebb;
+}
+/* Cute animations */
+.wiggle {
+  animation: wiggle 0.4s ease-in-out;
+}
+
+@keyframes wiggle {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(-6deg); }
+  50% { transform: rotate(6deg); }
+  100% { transform: rotate(0deg); }
+}
+
+.bounce {
+  animation: bounce 0.4s ease;
+}
+
+@keyframes bounce {
+  0% { transform: translateY(0); }
+  40% { transform: translateY(-14px); }
+  100% { transform: translateY(0); }
+}
+
+.sleepy {
+  animation: fade 1.2s ease infinite alternate;
+}
+
+@keyframes fade {
+  0% { opacity: 1; }
+  100% { opacity: 0.6; }
+}
+
+
+
